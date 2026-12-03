@@ -1,0 +1,12 @@
+# downloaded input data (fetch with scripts/download_data.py)
+**/data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Office lock and temp files
+~$*
+*.tmp
